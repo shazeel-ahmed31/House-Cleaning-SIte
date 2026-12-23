@@ -1,0 +1,1 @@
+A modern, responsive single-page website built for a residential cleaning service, designed with smooth scroll animations, clear service breakdowns, and a mobile-first layout to help convert local visitors into booking leads.
